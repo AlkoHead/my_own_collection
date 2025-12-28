@@ -1,0 +1,6 @@
+# AlkoHead/my_own_collection/roles/file_creator/tasks/main.yml
+
+- name: Create file using custom module
+  AlkoHead.my_own_collection.my_own_module:
+    path: "{{ file_creator_path }}"
+    content: "{{ file_creator_content }}"

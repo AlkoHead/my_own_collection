@@ -1,0 +1,7 @@
+# AlkoHead/my_own_collection/roles/file_creator/defaults/main.yml
+
+# Параметры для my_own_module
+file_creator_path: /tmp/default_file.txt
+file_creator_content: |
+  This is a default file created by file_creator role.
+  You can override file_creator_path and file_creator_content in your playbook.

@@ -1,0 +1,10 @@
+namespace: AlkoHead
+name: my_own_collection
+version: 1.0.0
+readme: README.md
+authors:
+  - AlkoHead
+description: Custom module to manage files
+license:
+  - GPL-3.0-or-later
+repository: https://github.com/AlkoHead/my_own_collection
